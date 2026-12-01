@@ -47,8 +47,8 @@ export default function SalesPage() {
         <div className="flex flex-wrap items-center gap-4 justify-between border-t border-white/10 pt-6">
           <div>© Whik lnc.</div>
           <div className="flex gap-4">
-            <a href="https://whik.co.kr" target="_blank" rel="noopener noreferrer" className="hover:text-neutral-300">
-              whik.co.kr
+            <a href="https://whiklab.com" target="_blank" rel="noopener noreferrer" className="hover:text-neutral-300">
+              whiklab.com
             </a>
             <a href="/" className="hover:text-neutral-300">
               AI Lab 홈

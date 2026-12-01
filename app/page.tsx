@@ -477,7 +477,7 @@ export default function Page() {
         <div className="flex flex-wrap items-center gap-4 justify-between border-t border-white/10 pt-6">
           <div>© Whik lnc.</div>
           <div className="flex gap-4">
-            <a href="#">http://whik.co.kr</a>
+            <a href="https://whiklab.com" target="_blank" rel="noopener noreferrer">https://whiklab.com</a>
           </div>
         </div>
       </footer>
